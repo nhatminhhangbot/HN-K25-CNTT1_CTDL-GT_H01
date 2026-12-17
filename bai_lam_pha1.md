@@ -3,7 +3,7 @@
 - **Mã đề:** 09
 - **Họ tên:** Nguyễn Nhật Minh
 - **Lớp:** HN-K25-CNTT1
-- **Link repository:**
+- **Link repository:** https://github.com/nhatminhhangbot/HN-K25-CNTT1_CTDL-GT_H01
 - **Hệ điều hành (Windows/macOS):** Windows 10
 - **Phiên bản Python (gõ `python --version`):** Python 3.14.4
 
@@ -54,4 +54,4 @@ RecursionError: maximum recursion depth exceeded
 
 ### b) Nguyên nhân
 
-Khi kiểm tra chuỗi đối xứng có độ dài chẵn (như "VV"), sau khi cắt hai đầu sẽ thành chuỗi rỗng "" có độ dài 0 và không chạm vào điều kiện dừng `len(ma) == 1`. Hàm gọi đệ quy vô hạn trên ""[1:-1] cho đến khi vượt quá giới hạn độ sâu đệ quy của Python.
+Khi kiểm tra chuỗi đối xứng có độ dài chẵn (như "VV"), sau khi cắt hai đầu sẽ thành chuỗi rỗng "" có độ dài 0 và không chạm vào điều kiện dừng `len(ma) == 1`. Hàm gọi đệ quy vô hạn trên [1:-1] cho đến khi vượt quá giới hạn độ sâu đệ quy của Python.
