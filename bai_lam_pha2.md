@@ -5,7 +5,7 @@
 - **Lớp:** HN-K25-CNTT1
 - **Link repository:** https://github.com/nhatminhhangbot/HN-K25-CNTT1_CTDL-GT_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://gemini.google.com/app/4ae642c0d6eab565?hl=en
 
 ## 4.6. Khách tiêm rời hàng chờ
 
