@@ -1,42 +1,44 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:** Nguyễn Nhật Minh
+- **Lớp:** HN-K25-CNTT1
 - **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Phiên bản Python (gõ `python --version`):**
+- **Hệ điều hành (Windows/macOS):** Windows 10
+- **Phiên bản Python (gõ `python --version`):** Python 3.14.4
 
 ## 4.1. Phân tích độ phức tạp
 
-| Hàm | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu) |
-|---|---|---|
-| tim_khach_tiem | | |
-| loc_trung | | |
-| goi_het | | |
+## 4.1. Phân tích độ phức tạp
+
+| Hàm            | Độ phức tạp thời gian (xấu nhất) | Lý do (một câu)                                                                                             |
+| -------------- | -------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| tim_khach_tiem | $O(n)$                           | Vòng lặp duyệt tối đa qua toàn bộ $n$ phần tử của danh sách khi không tìm thấy hoặc mã nằm ở cuối.          |
+| loc_trung      | $O(n^2)$                         | Vòng lặp qua $n$ phần tử kết hợp kiểm tra `not in` trên list `ket_qua` có kích thước tối đa $n$ ở mỗi bước. |
+| goi_het        | $O(n^2)$                         | Vòng lặp chạy $n$ lần và mỗi lần gọi `ds_cho.pop(0)` phải dịch chuyển các phần tử còn lại của list.         |
 
 ## 4.2. Hàng khách tiêm chờ tiêm
 
 > Chấm trực tiếp trên file vaxpoint/hang_doi.py. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
-- [ ] enqueue
-- [ ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
-- [ ] size
+- [ x ] enqueue
+- [ x ] dequeue (gồm trường hợp hàng rỗng và lấy phần tử cuối cùng)
+- [ x ] size
 
 ## 4.3. Lịch tiêm có nút Hoàn tác
 
 > Chấm trực tiếp trên file vaxpoint/lich_tiem.py.
 
-- [ ] huy_tiem
-- [ ] hoan_tac
+- [ x ] huy_tiem
+- [ x ] hoan_tac
 
 ## 4.4. Nút Làm lại
 
 > Chấm trực tiếp trên file vaxpoint/lich_tiem.py.
 
-- [ ] hoan_tac đẩy thao tác vào _lam_lai
-- [ ] lam_lai
-- [ ] dat_tiem, huy_tiem xoá hết các thao tác chờ làm lại
+- [ x ] hoan_tac đẩy thao tác vào \_lam_lai
+- [ x ] lam_lai
+- [ x ] dat_tiem, huy_tiem xoá hết các thao tác chờ làm lại
 
 ## 4.5. Đệ quy
 
@@ -44,18 +46,12 @@
 
 ### b) Mã làm hàm la_doi_xung lỗi
 
-```text
-(Ghi mã đã thử vào đây – xoá dòng này)
-
-```
+"VV"
 
 ### b) Tên lỗi Python báo
 
-```text
-(Dán dòng lỗi cuối cùng vào đây – xoá dòng này)
-
-```
+RecursionError: maximum recursion depth exceeded
 
 ### b) Nguyên nhân
 
-(Viết 1-2 câu – xoá dòng này)
+Khi kiểm tra chuỗi đối xứng có độ dài chẵn (như "VV"), sau khi cắt hai đầu sẽ thành chuỗi rỗng "" có độ dài 0 và không chạm vào điều kiện dừng `len(ma) == 1`. Hàm gọi đệ quy vô hạn trên ""[1:-1] cho đến khi vượt quá giới hạn độ sâu đệ quy của Python.
