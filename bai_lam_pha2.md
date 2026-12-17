@@ -57,4 +57,4 @@ TH4. Hàng VX-111, VX-222; gọi roi_hang("VX-999") (không có trong hàng)
 
 Đổi sang danh sách liên kết đôi, độ phức tạp của cả roi_hang có giảm không? Vì sao?
 
-Đổi sang danh sách liên kết đôi, độ phức tạp của cả roi_hang không giảm (vẫn là $O(n)$). Vì dù việc tìm con trỏ nút trước hoặc gỡ nút khi đã có tham chiếu thuận tiện hơn, thao tác tìm node theo giá trị `value` trên danh sách chưa sắp xếp vẫn phải duyệt tuyến tính $O(n)$ trong trường hợp xấu nhất.
+Đổi sang danh sách liên kết đôi, độ phức tạp của cả roi_hang không giảm (vẫn là O(n)). Vì dù việc tìm con trỏ nút trước hoặc gỡ nút khi đã có tham chiếu thuận tiện hơn, thao tác tìm node theo giá trị `value` trên danh sách chưa sắp xếp vẫn phải duyệt tuyến tính $O(n)$ trong trường hợp xấu nhất.
